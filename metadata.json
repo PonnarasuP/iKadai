@@ -1,0 +1,5 @@
+{
+  "name": "iKadai",
+  "description": "A Swiggy Instamart-style app for listing products, services, and processing orders with UPI QR payments.",
+  "requestFramePermissions": []
+}
